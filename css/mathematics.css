@@ -1,0 +1,6 @@
+.mathLevels {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(155px, 0.6fr));
+    height: 150px;
+    background-color: rgb(183, 183, 193);
+}
